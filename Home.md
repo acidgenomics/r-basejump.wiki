@@ -1,1 +1,1 @@
-Welcome to the basejump wiki!
+https://steinbaugh.com/basejump
