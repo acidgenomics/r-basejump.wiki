@@ -6,7 +6,7 @@ Replace `DESCRIPTION` with this:
 Package: basejump
 Title: TRAVIS BIOCONDUCTOR CACHE
 Description: TRAVIS BIOCONDUCTOR CACHE
-Version: 0.0.99
+Version: 0.0.9000
 Depends:
     R (>= 3.4)
 Imports:
