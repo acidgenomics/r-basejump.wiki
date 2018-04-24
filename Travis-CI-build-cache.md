@@ -1,3 +1,5 @@
+Set `script: true` in `.travis.yml`
+
 Replace `DESCRIPTION` with this:
 
 ```
@@ -15,5 +17,3 @@ Imports:
     S4Vectors
 
 ```
-
-And set `script: true` in `.travis.yml`
