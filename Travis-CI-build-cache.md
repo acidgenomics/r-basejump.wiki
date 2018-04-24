@@ -1,0 +1,19 @@
+Replace `DESCRIPTION` with this:
+
+```
+Package: basejump
+Title: TRAVIS BIOCONDUCTOR CACHE
+Description: TRAVIS BIOCONDUCTOR CACHE
+Version: 0.0.99
+Depends:
+    R (>= 3.4)
+Imports:
+    AnnotationHub,
+    GenomicFeatures,
+    GenomicRanges,
+    IRanges,
+    S4Vectors
+
+```
+
+And set `script: true` in `.travis.yml`
